@@ -1,10 +1,10 @@
 function myMap(arr, callback) {
   var result = [];
   for (var i = 0; i < arr.length; i++) {
-    var newElement = callback(arr[i], i);
+    var newElement = callback(arr[i]);
     result.push(newElement);
   }
-  console.log(result);
+return result;
 }
 function doubleNumber(num) {
   return num * 2;
